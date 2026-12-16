@@ -35,7 +35,7 @@ open_to   : ML internships and open-source collaboration
 </td>
 <td width="50%" valign="top" align="center">
 <h3>Machine learning</h3>
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" /> <img alt="Transformers" src="https://img.shields.io/badge/Transformers-7950B5?style=for-the-badge&logo=huggingface&logoColor=white" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" /> <img alt="Drain3" src="https://img.shields.io/badge/Drain3-087E8B?style=for-the-badge" /> <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-087EBA?style=for-the-badge&logo=kaggle&logoColor=white" />
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" /> <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-087EBA?style=for-the-badge&logo=kaggle&logoColor=white" />
 </td>
 </tr>
 <tr>
