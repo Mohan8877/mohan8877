@@ -1,4 +1,4 @@
-<img width="100%" alt="M Mohan • Machine Learning Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:071422,100:087E8B&height=200&section=header&text=M%20Mohan&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Machine%20Learning%20%7C%20NLP%20%7C%20Software%20Reliability&descAlignY=58&descSize=19" />
+<img width="100%" alt="M Mohan • Machine Learning Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:071422,100:087E8B&height=200&section=header&text=M%20Mohan&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Machine%20Learning%20%7C%20AI%20%&descSize=19" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=2900&pause=1200&color=00B8D9&center=true&vCenter=true&width=640&height=54&lines=Hey%2C+I%27m+Mohan%21;I+build+ML+tools+for+moderators;I+detect+anomalies+in+system+logs;I+turn+models+into+web+apps" alt="Hi, I'm Mohan. I build ML tools for moderation and software reliability." />
