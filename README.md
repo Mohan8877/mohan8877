@@ -8,6 +8,7 @@
   <a href="https://www.linkedin.com/in/m-mohan-44a36b319/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
   <a href="mailto:muneppamohan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://orcid.org/0009-0008-2221-1737"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-517B18?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <a href="https://mohan8877.vercel.app"><img alt="PortFolio" src="https://img.shields.io/badge/Portfolio?style=for-the-badge&logo=portfolio&logoColor=blue" /></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Mohan8877&style=for-the-badge&color=087E8B&label=Profile+views" />
 </p>
 
